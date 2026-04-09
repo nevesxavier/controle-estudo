@@ -1,0 +1,6 @@
+git: o git opera monitorando uma pasta salvando todos os snapshots das alterações. o git organiza os trabalhos em 
+três areas principais: diretório de trabalho: local onde se edita os arquivos. 
+Área de staging: é uma área que se coloca os arquivos que quer incluir no próximo commit.
+Repositório: é o histórico definitivo, onde os commits ficam salvos para sempre
+GITHUB: o github é a nuvem, salvando os repositórios git e permite colobração.
+VS Code: vem com suporte nativo para git, dispensando terminal na maiorias das tarefas do dia a dia.
