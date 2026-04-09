@@ -4,3 +4,32 @@ três areas principais: diretório de trabalho: local onde se edita os arquivos.
 Repositório: é o histórico definitivo, onde os commits ficam salvos para sempre
 GITHUB: o github é a nuvem, salvando os repositórios git e permite colobração.
 VS Code: vem com suporte nativo para git, dispensando terminal na maiorias das tarefas do dia a dia.
+
+Git: Conceitos Básicos
+O Git é um sistema de controle de versão distribuído que rastreia alterações em arquivos, permitindo colaboração e 
+histórico de projetos. 
+Repositório: Local onde o código e seu histórico completo são armazenados.
+Área de Staging (git add): Área preparatória onde as mudanças são listadas antes de serem salvas definitivamente.
+Commit (git commit): Um instantâneo ("foto") do repositório em um ponto específico. Salva as alterações
+ com uma mensagem descritiva.
+Branch (git branch): Linha de desenvolvimento independente. Permite trabalhar em novas funcionalidades sem 
+alterar o código principal (main ou master).
+Merge (git merge): Une o histórico de duas branches diferentes. 
+
+2. GitHub: Repositórios e Pull Request
+O GitHub é uma plataforma online que hospeda repositórios Git, permitindo a colaboração remota. 
+Repositórios Remotos: Versão do seu projeto armazenada na nuvem.
+Clone (git clone): Baixa um repositório remoto para sua máquina local.
+Push (git push): Envia as alterações locais (commits) para o repositório remoto.
+Pull (git pull): Traz as atualizações do repositório remoto para a sua máquina.
+Pull Request (PR): Uma solicitação para revisar e mesclar as alterações de uma branch para 
+outra (geralmente da funcionalidade para a main) antes que elas sejam integradas definitivamente. 
+
+3. VS Code: Controle de Versão Integrado
+O Visual Studio Code (VS Code) possui suporte nativo ao Git, permitindo realizar versionamento sem usar a linha de comando.
+
+Vista de Controle de Versão: Ícone no menu lateral (ícone de ramificação) mostra arquivos alterados.
+Stage/Unstage: Botão "+" ao lado dos arquivos prepara (staging) para o commit.
+Commit: Campo de mensagem e botão de confirmação permitem commitar diretamente.
+Branches: Alternar e criar branches pela barra de status inferior.
+Sincronização: Botões de Push e Pull aparecem para sincronizar com o GitHub. 
